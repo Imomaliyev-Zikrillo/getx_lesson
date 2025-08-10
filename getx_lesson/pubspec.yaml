@@ -1,0 +1,28 @@
+name: getx_lesson
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  cached_network_image: ^3.4.1
+  dio: ^5.8.0+1
+  flutter:
+    sdk: flutter
+  flutter_rating_bar: ^4.0.1
+  freezed_annotation: ^3.1.0
+  get: ^4.7.2
+  get_storage: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.6.0
+  freezed: ^3.2.0
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
